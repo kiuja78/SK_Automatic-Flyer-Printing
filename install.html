@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14263e">
+  <meta name="description" content="SK매직 MC 전단지 인쇄관리 프로그램을 앱처럼 설치하고 사용하세요.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="전단지 인쇄">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./app-icon.svg">
+  <link rel="apple-touch-icon" href="/skmagic-product-info/apple-touch-icon.png">
+  <title>MC 전단지 인쇄관리 | 설치 및 바로가기</title>
+  <style>
+    :root{font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;color:#172844;background:#f4f6fa}
+    *{box-sizing:border-box}body{margin:0}a,button{font:inherit}
+    button{cursor:pointer}.top{background:#14263e;color:#fff;padding:14px max(18px,calc((100vw - 950px)/2));display:flex;align-items:center;gap:12px}
+    .top img{width:42px;height:42px;border-radius:11px}.top strong{font-size:17px}.top small{display:block;margin-top:3px;color:#cbd6e7;font-size:12px}
+    .page{max-width:700px;margin:34px auto;padding:0 16px 30px}.main{background:white;border:1px solid #e2e7f0;border-radius:23px;box-shadow:0 20px 65px #17284410;padding:26px}
+    .hero{display:flex;gap:19px;align-items:center}.hero>img{width:106px;height:106px;border-radius:25px;box-shadow:0 10px 30px #14263e22}
+    h1{font-size:29px;letter-spacing:-1.3px;line-height:1.3;margin:0 0 6px}.eyebrow{color:#bd5d3a;font-weight:900;font-size:12px;margin:0 0 8px;letter-spacing:.4px}
+    .lead{font-size:14px;line-height:1.7;color:#5d6d83;margin:0}.features{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0}
+    .features span{background:#f1f5fa;border-radius:100px;padding:8px 10px;font-size:12px;font-weight:700;color:#3d526c}
+    .primary,.secondary{display:block;width:100%;min-height:53px;border:0;border-radius:13px;font-weight:900;font-size:16px}
+    .primary{background:#e86d46;color:#fff;box-shadow:0 5px 15px #f089662a}
+    .secondary{margin-top:10px;border:1px solid #cad5e4;color:#1a3252;background:#f6f8fb;text-align:center;line-height:51px;text-decoration:none}
+    .primary:active,.secondary:active{transform:scale(.997)}
+    .info{background:#eff6fb;border:1px solid #dce9f3;border-radius:15px;padding:17px 18px;margin-top:24px}
+    .info h2{font-size:16px;margin:0 0 11px}.info p{font-size:13px;line-height:1.7;margin:8px 0;color:#435a73}
+    .info ol{padding-left:22px;margin:9px 0 0;font-size:13px;line-height:1.9;color:#405671}
+    .notice{font-size:12px;line-height:1.8;color:#62758d;margin:17px 0 0}
+    .status{display:flex;align-items:center;gap:8px;min-height:24px;margin-bottom:14px;font-size:13px;font-weight:700;color:#2c6748}
+    .dot{width:8px;height:8px;background:#37a879;border-radius:50%}
+    .bottom{margin-top:19px;text-align:center;font-size:12px;color:#75859a}
+    @media(max-width:540px){.page{margin:16px auto}.main{padding:21px 16px;border-radius:18px}.hero{align-items:flex-start;gap:12px}.hero>img{width:76px;height:76px;border-radius:18px}h1{font-size:22px}.eyebrow{font-size:11px}.features{margin:18px 0;gap:6px}.features span{font-size:11px;padding:7px 9px}}
+  </style>
+</head>
+<body>
+<header class="top"><img src="./app-icon.svg" alt=""><div><strong>SK매직 · MC 전단지 인쇄관리</strong><small>전단지 출력 프로그램 · 바로가기 설치</small></div></header>
+<main class="page">
+  <section class="main">
+    <div class="hero"><img src="./app-icon.svg" alt="전단지 인쇄 앱 아이콘"><div><p class="eyebrow">전단지 인쇄관리 · WEB APP</p><h1>홈 화면에 아이콘으로 설치하세요</h1><p class="lead">받은 링크로 설치하고 전단지 출력 프로그램을 앱처럼 실행할 수 있습니다.</p></div></div>
+    <div class="features"><span>앞면·뒷면 세트</span><span>MC 정보 선택</span><span>A4 단면·양면</span><span>전단지 폴더 관리</span><span>출력 보관함</span></div>
+    <div id="status" class="status"><span class="dot"></span><span id="statusText">설치 방법 확인 중…</span></div>
+    <button class="primary" id="installBtn" type="button">바로가기 아이콘 설치</button>
+    <a class="secondary" id="openApp" href="./index.html">설치하지 않고 프로그램 바로 실행</a>
+    <div class="info" aria-live="polite"><h2 id="guideTitle">설치 안내</h2><div id="guideBody"><p>브라우저와 기기를 확인하고 있습니다.</p></div></div>
+    <p class="notice"><strong>참고:</strong> 스마트폰·PC의 보안 정책에 따라 최종 설치 확인은 사용자가 직접 눌러야 합니다. 회사 업무용 PC·VDI에서는 보안 정책상 바로가기 설치가 제한될 수 있습니다.</p>
+    <p class="notice"><strong>데이터 보관:</strong> 등록한 MC·전단지·출력기록은 해당 브라우저 저장소에 보관됩니다. 기존 PC용 프로그램의 데이터를 옮기려면 기존 프로그램에서 전체 백업 후 웹 버전에서 복원하세요.</p>
+  </section>
+  <p class="bottom">SK MAGIC · MC 전단지 인쇄관리 · 기존 v1.6의 전단지 및 출력 기능 유지</p>
+</main>
+<script>
+(()=>{
+  'use strict';
+  const $=id=>document.getElementById(id),btn=$('installBtn'),status=$('statusText');
+  const ua=navigator.userAgent||'';
+  const isIOS=/iPad|iPhone|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const isAndroid=/Android/i.test(ua);
+  const isKakao=/KAKAOTALK|KAKAOSTORY/i.test(ua);
+  const isEmbedded=isKakao||/Instagram|FBAN|FBAV|Line\//i.test(ua)||(isAndroid&&/; wv\)/i.test(ua));
+  const installed=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  let pending=null;
+  function guide(title,lines){
+    $('guideTitle').textContent=title;
+    const body=$('guideBody');body.replaceChildren();
+    const ol=document.createElement('ol');
+    for(const line of lines){const li=document.createElement('li');li.textContent=line;ol.append(li)}
+    body.append(ol);
+  }
+  function show(){
+    if(installed()){status.textContent='이미 앱으로 실행 중입니다.';btn.textContent='전단지 프로그램 열기';guide('설치 완료',['이제 앱 아이콘으로 전단지 인쇄 프로그램을 실행할 수 있습니다.']);return}
+    if(isEmbedded){
+      status.textContent='카카오톡 등 앱 내부 브라우저입니다.';
+      guide('외부 브라우저에서 설치하세요',[
+        isIOS?'공유 또는 메뉴에서 Safari로 열기를 선택하세요.':'메뉴(⋯)에서 기본 브라우저/Chrome으로 열기를 선택하세요.',
+        '외부 브라우저가 열리면 다시 설치 버튼을 누르세요.',
+        isIOS?'Safari에서 공유 → 홈 화면에 추가 → 추가를 누르세요.':'Chrome 또는 삼성 인터넷에서 앱 설치/홈 화면에 추가를 선택하세요.'
+      ]);
+      return;
+    }
+    if(isIOS){
+      status.textContent='아이폰·아이패드: 홈 화면에 추가가 가능합니다.';
+      guide('아이폰 · Safari에서 설치하기',['Safari에서 이 링크를 여세요.','하단 또는 상단의 공유 버튼(□↑)을 누르세요.','홈 화면에 추가 → 추가를 선택하세요.','홈 화면의 전단지 인쇄 아이콘으로 실행하세요.']);
+      btn.textContent='아이폰 설치 방법 보기';
+      return;
+    }
+    if(pending){status.textContent='설치 준비 완료 · 버튼을 눌러 설치하세요.';btn.textContent='바로가기 아이콘 설치';return}
+    if(isAndroid){
+      status.textContent='갤럭시·안드로이드: 브라우저에서 설치할 수 있습니다.';
+      guide('갤럭시 · Chrome/삼성 인터넷에서 설치하기',['Chrome 또는 삼성 인터넷에서 이 링크를 여세요.','오른쪽 위 메뉴(⋮ 또는 ☰)를 누르세요.','앱 설치 또는 홈 화면에 추가 → 설치/추가를 선택하세요.']);
+    }else{
+      status.textContent='PC: Chrome 또는 Edge에서 설치할 수 있습니다.';
+      guide('PC 바탕화면 설치하기',['Chrome 또는 Edge에서 이 링크를 여세요.','주소창 오른쪽의 설치 아이콘 또는 브라우저 메뉴에서 앱 설치를 선택하세요.','설치 후 바탕화면이나 시작 메뉴의 전단지 인쇄 아이콘으로 실행하세요.']);
+    }
+    btn.textContent='설치 방법 확인';
+  }
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pending=e;show()});
+  window.addEventListener('appinstalled',()=>{pending=null;status.textContent='설치가 완료되었습니다!';btn.textContent='전단지 프로그램 열기';guide('설치 완료',['홈 화면이나 바탕화면의 아이콘을 눌러 전단지 인쇄 프로그램을 이용하세요.'])});
+  btn.addEventListener('click',async()=>{
+    if(installed()||btn.textContent==='전단지 프로그램 열기'){location.href='./index.html';return}
+    if(pending&&!isEmbedded){
+      const evt=pending;pending=null;
+      try{await evt.prompt();const choice=await evt.userChoice;if(choice?.outcome==='accepted'){status.textContent='설치를 확인했습니다. 아이콘이 생성되면 열어주세요.'}}catch(e){status.textContent='브라우저 메뉴를 이용해 설치해주세요.'}
+      show();
+    }else{show();$('guideTitle').scrollIntoView({behavior:'smooth',block:'center'})}
+  });
+  if('serviceWorker' in navigator && location.protocol==='https:'){
+    navigator.serviceWorker.register('./service-worker.js',{scope:'./'}).catch(()=>{});
+  }
+  show();
+})();
+</script>
+</body>
+</html>
